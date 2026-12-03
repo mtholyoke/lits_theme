@@ -897,14 +897,19 @@ function lits_theme_preprocess_page(&$variables) {
           $variables['page']['#cache']['max-age'] = 300;
           $variables['sidebar_location'] = 'none';
         }
+        elseif ($variables['term_type'] === 'tags') {
+          $variables['sidebar_location'] = 'none';
+        }
         break;
 
       // LITS Complex hours page.
-      // Service desk hours pages.
-      // Search results page.
       case 'lits_hours.lits_complex_hours':
+      // Service desk hours pages.
       case 'lits_hours.service_desk_hours':
+      // Search results page.
       case 'search.view_lits_vertex_search':
+      // Site tags.
+      case 'view.site_tag_index.page_1':
         $variables['sidebar_location'] = 'none';
         break;
 
