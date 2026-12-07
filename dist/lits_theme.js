@@ -335,8 +335,8 @@ __webpack_require__.r(__webpack_exports__);
     attach: context => {
       $('.toggle', context).each(function (index, toggle) {
         $(toggle).click(event => {
-          containerId = `#${$(toggle).attr("aria-controls")}`;
-          $container = $(containerId);
+          const containerId = `#${$(toggle).attr("aria-controls")}`;
+          const $container = $(containerId);
           $container.slideToggle(400, function () {
             $container.toggleClass("open");
             $(toggle).attr("aria-expanded", function (i, attr) {
